@@ -1,0 +1,91 @@
+      /*semua halaman*/
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: rgb(196, 171, 171);
+
+        }
+        p {
+            color: red;
+        }
+
+        .login-container {
+            background: rgb(157, 204, 233);
+            background-position: right;
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgb(62, 89, 116);
+            width: 320px;
+            text-align: center;
+            animation: alternate;
+        }
+
+        .login-container h2 {
+            margin-bottom: 1.5rem;
+            color: black;
+        }
+
+        .inputform {
+            position: relative;
+            margin-bottom: 1.5rem;
+        }
+
+        .inputform input {
+            width: 100%;
+            padding: 10px 10px;
+            font-size: 1rem;
+            border: 1px solid black;
+            border-radius: 15px;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        .inputform input:focus {
+            border-color: black;
+        }
+
+        .inputform label {
+            position: absolute;
+            top: 10px;
+            left: 12px;
+            color: black;
+            pointer-events: none;
+            transition: 0.3s ease all;
+        }
+
+        .inputform input:focus + label,
+        .inputform input:valid + label {
+            top: -15px;
+            left: 8px;
+            font-size: 0.8rem;
+            color: black;
+            padding: 0 4px;
+            border-radius: 20px;
+        }
+
+        button {
+            width: 200px;
+            padding: 15px;
+            background: rgb(96, 135, 167);
+            border: none;
+            color: rgb(19, 25, 30);
+            border-radius: 15px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: rgb(114, 167, 228);
+            transform: translate(4.5px);
+        }
+  
